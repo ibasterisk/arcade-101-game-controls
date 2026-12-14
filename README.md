@@ -1,9 +1,24 @@
-[![Slovensky](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
+# 🕹️ Arcade-101 – Game Controls
 
-# Arcade-101 – Game Controls
+[![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
 Konfigurácie ovládania hier pre arkádový automat
 Waveshare Arcade-101-1P s Raspberry Pi 3 a Batocera Linux.
+
+## 🗂️ Výber konfigurácie
+
+- [Ovládač GPIO](batocera/emulationstation/gpio-controller.xml) pre zariadenie Arcade-101.
+- [Mapovanie klávesov](dos/) pre jednotlivé hry.
+- [Remapy RetroArch](retroarch/DOSBox-pure/) pre jadro DOSBox Pure.
+
+Pred nahradením súboru zálohuj pôvodnú konfiguráciu. V Linuxe záleží aj na veľkosti písmen v názve hry.
+
+## 📥 Stiahnutie projektu
+
+```bash
+git clone https://github.com/ibasterisk/arcade-101-game-controls.git
+cd arcade-101-game-controls
+```
 
 ## Účel repozitára
 

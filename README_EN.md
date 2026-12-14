@@ -1,8 +1,23 @@
-[![Slovensky](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
+# 🕹️ Arcade-101 – Game Controls
 
-# Arcade-101 – Game Controls
+[![Slovenčina](images/sk.png)](README.md) | [![English](images/en.png)](README_EN.md)
 
 Game control configurations for the Waveshare Arcade-101-1P arcade cabinet, powered by a Raspberry Pi 3 and Batocera Linux.
+
+## 🗂️ Choose a configuration
+
+- [GPIO controller](batocera/emulationstation/gpio-controller.xml) for the Arcade-101 cabinet.
+- [Keyboard mappings](dos/) for individual games.
+- [RetroArch remaps](retroarch/DOSBox-pure/) for the DOSBox Pure core.
+
+Back up the original configuration before replacing a file. Game filenames on Linux are case-sensitive.
+
+## 📥 Get the project
+
+```bash
+git clone https://github.com/ibasterisk/arcade-101-game-controls.git
+cd arcade-101-game-controls
+```
 
 ## Repository purpose
 
