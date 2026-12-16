@@ -11,7 +11,7 @@ Waveshare Arcade-101-1P s Raspberry Pi 3 a Batocera Linux.
 - [Mapovanie klávesov](dos/) pre jednotlivé hry.
 - [Remapy RetroArch](retroarch/DOSBox-pure/) pre jadro DOSBox Pure.
 
-Pred nahradením súboru zálohuj pôvodnú konfiguráciu. V Linuxe záleží aj na veľkosti písmen v názve hry.
+Pred nahradením súboru zálohujte pôvodnú konfiguráciu. V Linuxe záleží aj na veľkosti písmen v názve hry.
 
 ## 📥 Stiahnutie projektu
 
